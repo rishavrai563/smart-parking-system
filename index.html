@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <base href="/" />
+    <script>
+      (function() {
+        var params = new URLSearchParams(window.location.search);
+        var redirect = params.get('redirect');
+        if (redirect) {
+          try {
+            var url = decodeURIComponent(redirect);
+            window.history.replaceState(null, '', url);
+          } catch (e) {
+            console.error('Redirect param decode failed', e);
+          }
+        }
+      })();
+    </script>
+    <title>car-park-krle-bhai</title>
+    <meta name="description" content="trust me , i didnt used chatgpt (▀̿Ĺ̯▀̿ ̿)">
+    <meta name="author" content="Lovable" />
+
+    
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@lovable_dev" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    <meta property="og:title" content="car-park-krle-bhai">
+  <meta name="twitter:title" content="car-park-krle-bhai">
+  <meta property="og:description" content="trust me , i didnt used chatgpt (▀̿Ĺ̯▀̿ ̿)">
+  <meta name="twitter:description" content="trust me , i didnt used chatgpt (▀̿Ĺ̯▀̿ ̿)">
+  <link rel="icon" type="image/x-icon" href="https://storage.googleapis.com/gpt-engineer-file-uploads/ttnQE60EKsVK21G2HkxFmFI2RTm1/uploads/1761681686527-Screenshot 2025-10-29 012755.png">
+</head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
